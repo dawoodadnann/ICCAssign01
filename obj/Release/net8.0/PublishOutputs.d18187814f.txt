@@ -1,0 +1,7 @@
+C:\Users\Dawood Adnan\Desktop\iccAssign01\CloudAssignmentApp\publish\CloudAssignmentApp.exe
+C:\Users\Dawood Adnan\Desktop\iccAssign01\CloudAssignmentApp\publish\appsettings.Development.json
+C:\Users\Dawood Adnan\Desktop\iccAssign01\CloudAssignmentApp\publish\appsettings.json
+C:\Users\Dawood Adnan\Desktop\iccAssign01\CloudAssignmentApp\publish\CloudAssignmentApp.dll
+C:\Users\Dawood Adnan\Desktop\iccAssign01\CloudAssignmentApp\publish\CloudAssignmentApp.deps.json
+C:\Users\Dawood Adnan\Desktop\iccAssign01\CloudAssignmentApp\publish\CloudAssignmentApp.runtimeconfig.json
+C:\Users\Dawood Adnan\Desktop\iccAssign01\CloudAssignmentApp\publish\CloudAssignmentApp.pdb

@@ -1,0 +1,30 @@
+@page
+@model CloudAssignmentApp.Pages.Azure_ServicesModel
+@{
+    ViewData["Title"] = "Azure Services for PakPulse";
+}
+
+<section class="hero text-center">
+    <div class="container">
+        <h1 class="title text-gradient">Azure Services for PakPulse</h1>
+        <p class="subtitle">Selected Azure services and how they fit into the PakPulse architecture.</p>
+    </div>
+</section>
+
+<div class="container mt-4">
+    <div class="card glass-card p-4">
+        <h3>Planned Azure Services</h3>
+        <ul>
+            <li><strong>Azure App Service:</strong> Host Golang microservices or the frontend web app — managed hosting with autoscale for availability.</li>
+            <li><strong>Azure Service Bus:</strong> Message broker for reliable inter-service communication and event-driven workflows.</li>
+            <li><strong>Azure Database for PostgreSQL:</strong> Primary relational store for users, alerts, posts and metadata.</li>
+            <li><strong>Azure Blob Storage:</strong> Store uploaded images and media securely and serve via CDN for low-latency access.</li>
+            <li><strong>Azure Functions:</strong> Serverless scrapers and integration tasks to ingest external feeds and publish events to the Service Bus.</li>
+            <li><strong>Azure AD B2C:</strong> Authentication, social login and user management while keeping user data secure.</li>
+            <li><strong>Application Insights & Azure Monitor:</strong> Telemetry and monitoring to measure performance and reliability.</li>
+        </ul>
+
+        <h4 class="mt-3">Why these services?</h4>
+        <p class="text-muted">They provide managed scalability, integrated observability, secure identity, and serverless automation which reduces operational overhead while allowing rapid development and CI/CD driven deployments.</p>
+    </div>
+</div>

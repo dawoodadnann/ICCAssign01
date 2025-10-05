@@ -1,0 +1,60 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "PakPulse — Home";
+
+}
+
+<div class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-3 fw-bold text-gradient mb-3">PakPulse</h1>
+        <p class="lead text-light opacity-75 mb-4">PakPulse — Cloud-Based Real-Time Local News & Community Alert System. A cloud-native web application that aggregates, delivers and crowdsources local alerts and news tailored for Pakistani communities.</p>
+        <a class="btn btn-glow btn-lg px-4 py-2" href="#details">Project Overview & Team</a>
+    </div>
+</div>
+
+<div class="container py-5" id="details">
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="glass-card p-4 h-100">
+                <h3 class="mb-3 text-gradient">Project Overview</h3>
+                <p>PakPulse aggregates real-time local news, alerts and community posts (traffic, weather, safety, events). Users receive location-based notifications and can contribute posts with images. The system emphasizes immediacy and relevance by combining automated scraping, user reports and push/WebSocket notifications.</p>
+
+                <h4 class="mt-3">Objectives</h4>
+                <ul>
+                    <li>Build a cloud-native app with real-time, location-based alerting.</li>
+                    <li>Support user-generated posts with images stored securely.</li>
+                    <li>Deliver real-time notifications via WebSockets/push mechanisms.</li>
+                    <li>Use Azure Functions for automated scraping and integrations.</li>
+                    <li>Implement CI/CD for automated deployment.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="glass-card p-4 h-100">
+                <h3 class="mb-3 text-gradient">Team & Plan</h3>
+                <p><strong>Team:</strong></p>
+                <ul class="list-unstyled">
+                    <li><strong>Project Lead:</strong> Muhammad Mussab (22K-4146)</li>
+                    <li>Ilyas Moiz (22K-4255)</li>
+                    <li>Daniyal Saeed Dani (22K-4233)</li>
+                    <li>Dawood Adnan (22K-4663)</li>
+                    <li>Irtiza Ahmed Siddiqi (22K-4211)</li>
+                    <li>Amna Husain (22K-5102)</li>
+                    <li>Jassim Javed (22K-5123)</li>
+                </ul>
+
+                <h4 class="mt-3">High-level Plan</h4>
+                <ul class="timeline">
+                    <li><span>Week 1:</span> Requirement analysis, architecture and design.</li>
+                    <li><span>Week 2:</span> Core implementation (frontend & microservices) and UI integration.</li>
+                    <li><span>Week 3:</span> Cloud integration (storage, messaging, functions) and real-time features.</li>
+                    <li><span>Week 4:</span> Testing, deployment, monitoring and documentation.</li>
+                </ul>
+
+                <a class="btn btn-outline-light mt-3" href="/Architecture">Read Architecture</a>
+            </div>
+        </div>
+    </div>
+</div>
